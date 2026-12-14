@@ -1,0 +1,17 @@
+# Local analysis inputs and outputs
+/work/
+*.fits
+*.fits.gz
+*.fit
+*.rar
+*.zip
+*.tar*
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/

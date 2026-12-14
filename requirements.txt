@@ -1,0 +1,9 @@
+# For interactive notebooks and local FITS processing.
+# Reading the catalog summary alone needs only the Python standard library.
+numpy
+scipy
+astropy
+opencv-python
+matplotlib
+jupyterlab
+# The optional SDSS queries in the acquisition notebook also require astroquery.
